@@ -1,0 +1,10 @@
+- tableInfo 
+  - tableName
+  - upperCamelTable 
+  - lowerCamelTable
+  - columns
+    - columnName
+    - typeName
+    - javaTypeSimpleName
+    - javaTypeFullName
+    - dataType
